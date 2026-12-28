@@ -9,6 +9,6 @@
 <text x="52" y="98" fill="#7CFF9B">$ whoami</text><text x="180" y="98" fill="#E1F2E5">Nemindu Shan</text>
 <text x="52" y="134" fill="#7CFF9B">$ focus --now</text><text x="225" y="134" fill="#E1F2E5">AI · Web Development · Cloud · Business</text>
 <text x="52" y="170" fill="#7CFF9B">$ build --next</text><text x="225" y="170" fill="#E1F2E5">Ideas into practical digital projects</text>
-<text x="52" y="206" fill="#7CFF9B">$ status</text><text x="150" y="206" fill="#E1F2E5">Learning continuously <tspan fill="#7CFF9B">▌</tspan></text>
+<text x="52" y="206" fill="#7CFF9B">$ status</text><text x="150" y="206" fill="#E1F2E5">Learning continuously <tspan fill="#7CFF9B">▌<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
 </g>
 </svg>
