@@ -5,16 +5,16 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:07130d,50:0b2418,100:102f20&height=150&section=header&text=NEMINDU%20SHAN&fontSize=42&fontColor=7CFF9B&fontAlignY=52&desc=BUILDING%20IDEAS%20INTO%20REALITY&descSize=12&descColor=C4E8CF&animation=fadeIn" width="100%" />
-
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-7CFF9B?style=for-the-badge&logo=githubpages&logoColor=07130d)](https://shankobewatta.github.io/nemindu-shan-cv/)
-[![GitHub](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=7CFF9B)](https://github.com/shankobewatta)
+<img src="https://raw.githubusercontent.com/shankobewatta/shankobewatta/main/assets/pixel-name-banner.svg" width="100%" alt="Pixel-grid banner spelling Nemindu Shan" />
 
 <br/>
 
 <sub><b>✦ COMMIT GRID / PERSONAL PROFILE ✦</b></sub>
+
+<br/><br/>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-7CFF9B?style=for-the-badge&logo=githubpages&logoColor=07130d)](https://shankobewatta.github.io/nemindu-shan-cv/)
+[![GitHub](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=7CFF9B)](https://github.com/shankobewatta)
 
 </div>
 
