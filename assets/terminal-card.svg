@@ -6,6 +6,9 @@
 <circle cx="44" cy="39" r="6" fill="#7CFF9B"/><circle cx="66" cy="39" r="6" fill="#568C68"/><circle cx="88" cy="39" r="6" fill="#315B40"/>
 <text x="500" y="44" fill="#A8CDB4" font-family="monospace" font-size="13" text-anchor="middle">shan@github: ~/profile</text>
 <g font-family="monospace" font-size="18">
+<rect x="52" y="224" width="0" height="3" rx="1.5" fill="#7CFF9B" opacity=".75">
+ <animate attributeName="width" values="0;880;0" dur="7s" repeatCount="indefinite"/>
+</rect>
 <text x="52" y="98" fill="#7CFF9B">$ whoami</text><text x="180" y="98" fill="#E1F2E5">Nemindu Shan</text>
 <text x="52" y="134" fill="#7CFF9B">$ focus --now</text><text x="225" y="134" fill="#E1F2E5">AI · Web Development · Cloud · Business</text>
 <text x="52" y="170" fill="#7CFF9B">$ build --next</text><text x="225" y="170" fill="#E1F2E5">Ideas into practical digital projects</text>
