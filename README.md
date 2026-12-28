@@ -64,6 +64,8 @@ I enjoy turning ideas into practical digital projects, exploring emerging techno
 
 <img src="https://raw.githubusercontent.com/shankobewatta/shankobewatta/main/assets/pixel-toolkit.svg" width="100%" alt="Pixel-art technology icons for Python, AI, GitHub, cloud and cybersecurity" />
 
+<img src="https://raw.githubusercontent.com/shankobewatta/shankobewatta/main/assets/pixel-signal.svg" width="100%" alt="Animated learning and building status strip" />
+
 </div>
 
 ---
