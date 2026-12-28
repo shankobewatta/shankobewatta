@@ -2,23 +2,24 @@
 <defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#21452F" opacity=".5"/></pattern></defs>
 <rect width="1000" height="190" rx="16" fill="#08150E"/><rect width="1000" height="190" rx="16" fill="url(#g)"/><rect x="16" y="16" width="968" height="158" rx="10" fill="none" stroke="#28583A"/>
 <g fill="#7CFF9B" font-family="monospace" font-size="12" text-anchor="middle">
+<text x="500" y="20" font-size="8" letter-spacing="3" opacity=".6">SYSTEMS ONLINE · SKILLS IN MOTION</text>
 <text x="140" y="144">PYTHON</text><text x="320" y="144">AI / AGENTS</text><text x="500" y="144">GITHUB</text><text x="680" y="144">CLOUD</text><text x="860" y="144">SECURITY</text>
 </g>
-<g transform="translate(112 38)" fill="none" stroke="#7CFF9B" stroke-width="5" stroke-linecap="square">
+<g transform="translate(112 38)" fill="none" stroke="#7CFF9B" stroke-width="5" stroke-linecap="square"><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" begin="0.00s" repeatCount="indefinite" additive="sum"/><animate attributeName="opacity" values=".72;1;.72" dur="3.6s" begin="0.00s" repeatCount="indefinite"/>
 <!-- Python-inspired pixel snake -->
 <path d="M8 8h42v18H32v12H8zM50 50H8V32h18V20h24z"/><path d="M40 14h2M18 44h2"/>
 </g>
-<g transform="translate(282 36)" fill="none" stroke="#7CFF9B" stroke-width="4">
+<g transform="translate(282 36)" fill="none" stroke="#7CFF9B" stroke-width="4"><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" begin="0.35s" repeatCount="indefinite" additive="sum"/><animate attributeName="opacity" values=".72;1;.72" dur="3.6s" begin="0.25s" repeatCount="indefinite"/>
 <rect x="0" y="0" width="76" height="68" rx="7"/><path d="M38 -12v12M38 68v12M-12 34h12M76 34h12M12 14h52M12 28h30M12 42h48M12 54h24"/>
 <circle cx="38" cy="40" r="9"/>
 </g>
-<g transform="translate(465 40)" fill="none" stroke="#7CFF9B" stroke-width="5" stroke-linecap="square">
+<g transform="translate(465 40)" fill="none" stroke="#7CFF9B" stroke-width="5" stroke-linecap="square"><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" begin="0.70s" repeatCount="indefinite" additive="sum"/><animate attributeName="opacity" values=".72;1;.72" dur="3.6s" begin="0.50s" repeatCount="indefinite"/>
 <path d="M14 16l-16 18 16 18M50 16l16 18-16 18M40 8L24 60"/>
 </g>
-<g transform="translate(644 36)" fill="none" stroke="#7CFF9B" stroke-width="5" stroke-linejoin="round">
+<g transform="translate(644 36)" fill="none" stroke="#7CFF9B" stroke-width="5" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" begin="1.05s" repeatCount="indefinite" additive="sum"/><animate attributeName="opacity" values=".72;1;.72" dur="3.6s" begin="0.75s" repeatCount="indefinite"/>
 <path d="M0 24l38-20 38 20v28L38 72 0 52z"/><path d="M0 24l38 20 38-20M38 44v28"/>
 </g>
-<g transform="translate(830 34)" fill="none" stroke="#7CFF9B" stroke-width="5" stroke-linejoin="round">
+<g transform="translate(830 34)" fill="none" stroke="#7CFF9B" stroke-width="5" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" begin="1.40s" repeatCount="indefinite" additive="sum"/><animate attributeName="opacity" values=".72;1;.72" dur="3.6s" begin="1.00s" repeatCount="indefinite"/>
 <path d="M38 0l34 13v25c0 23-15 39-34 49C19 77 4 61 4 38V13z"/><path d="M21 39l12 12 24-26"/>
 </g>
 </svg>
