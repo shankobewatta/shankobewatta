@@ -32,6 +32,12 @@ Hey! I'm **Nemindu Shan** — a Sri Lankan student interested in the intersectio
 
 I enjoy turning ideas into practical digital projects, exploring emerging technologies, and continuously building my skills through hands-on work.
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/shankobewatta/shankobewatta/main/assets/terminal-card.svg" width="100%" alt="Terminal-style introduction panel" />
+
+</div>
+
 - ⌘ Interested in **AI, web development, cloud computing, and cybersecurity**
 - ⌘ Exploring how **technology and business** can work together
 - ⌘ Learning by building, experimenting, and improving
@@ -60,17 +66,69 @@ I enjoy turning ideas into practical digital projects, exploring emerging techno
 
 </div>
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/shankobewatta/shankobewatta/main/assets/pixel-toolkit.svg" width="100%" alt="Pixel-art technology icons for Python, AI, GitHub, cloud and cybersecurity" />
+
+</div>
+
 ---
 
 ## ░ FEATURED BUILDS
 
-| PROJECT | WHAT IT IS |
-|:--|:--|
-| **[Ayubowan Trails](https://github.com/shankobewatta/ayubowan-trails)** | A Sri Lanka travel discovery project focused on places, stays, food, and travel. |
-| **[HELGRO](https://github.com/shankobewatta/helgro)** | A smart agriculture platform concept for Sri Lankan farmers. |
-| **[Evolution Auto](https://github.com/shankobewatta/evolution-auto)** | A website and digital platform concept for the automotive space. |
-| **[seat.lk](https://github.com/shankobewatta/seatlk)** | A stadium and seat-booking project. |
-| **[Gesture Cam](https://github.com/shankobewatta/gesture-cam)** | An experimental camera and gesture-based project. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[✦ AYUBOWAN TRAILS](https://github.com/shankobewatta/ayubowan-trails)**
+
+Discover Sri Lanka — places, stays, food and travel.
+
+<sub>TRAVEL · DISCOVERY</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[✦ HELGRO](https://github.com/shankobewatta/helgro)**
+
+A smart agriculture platform concept for Sri Lankan farmers.
+
+<sub>AGRI-TECH · DIGITAL SOLUTIONS</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[✦ EVOLUTION AUTO](https://github.com/shankobewatta/evolution-auto)**
+
+A website and digital platform for the automotive space.
+
+<sub>AUTOMOTIVE · WEB</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[✦ SEAT.LK](https://github.com/shankobewatta/seatlk)**
+
+A stadium and seat-booking project.
+
+<sub>BOOKING · WEB PLATFORM</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**[✦ GESTURE CAM](https://github.com/shankobewatta/gesture-cam)**
+
+An experimental camera and gesture-based project.
+
+<sub>CAMERA · EXPERIMENTAL TECH</sub>
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 <sub>MORE EXPERIMENTS · MORE BUILDS · ALWAYS LEARNING</sub>
@@ -95,15 +153,38 @@ I enjoy turning ideas into practical digital projects, exploring emerging techno
 
 ## ░ CURRENTLY EXPLORING
 
-```text
-[■■■■■■□□□□] Artificial Intelligence & AI Agents
-[■■■■■□□□□□] Python & JavaScript
-[■■■■■□□□□□] Cloud Technologies
-[■■■■□□□□□□] Cybersecurity
-[■■■■□□□□□□] Business Analysis & FinTech
-```
+<div align="center">
 
-<sub>Progress bars are visual markers for areas I'm exploring — not formal skill ratings.</sub>
+| LEARNING TRACK | CURRENT FOCUS |
+|:--|:--|
+| ▣ **AI & AI Agents** | Exploring practical AI workflows |
+| ▣ **Python & JavaScript** | Building and experimenting |
+| ▣ **Cloud Technologies** | Azure and cloud fundamentals |
+| ▣ **Cybersecurity** | Networking and security foundations |
+| ▣ **Business & FinTech** | Connecting technology with business |
+
+</div>
+
+<sub>These are current learning interests, not proficiency ratings.</sub>
+
+---
+
+## ░ DEVELOPER MILESTONES
+
+A selection of learning milestones and certificates:
+
+| YEAR / DATE | MILESTONE |
+|:--|:--|
+| **2026** | Oracle Playbook for Financial Excellence |
+| **2026** | Oracle Fusion Claw: An Introduction |
+| **2026** | Microsoft Introduction to Generative AI and Agents |
+| **2026** | Oxford Leadership Development |
+| **2026** | OPSWAT Academy — ICIP badge |
+| **2025** | Microsoft Azure Cloud Computing |
+| **2024** | Canva courses |
+| **—** | Alison Computer Networking |
+
+<sub>Selected credentials and learning milestones. See my portfolio for the broader profile.</sub>
 
 ---
 
