@@ -13,6 +13,12 @@
  <clipPath id="bannerClip"><rect x="19" y="19" width="962" height="222" rx="11"/></clipPath>
 </defs>
 <g clip-path="url(#bannerClip)">
+ <g fill="#7CFF9B" opacity=".75">
+  <rect x="115" y="38" width="5" height="5"><animate attributeName="opacity" values=".12;1;.12" dur="2.4s" repeatCount="indefinite"/></rect>
+  <rect x="865" y="210" width="5" height="5"><animate attributeName="opacity" values="1;.15;1" dur="3.1s" repeatCount="indefinite"/></rect>
+  <rect x="920" y="72" width="5" height="5"><animate attributeName="opacity" values=".1;.9;.1" dur="2.8s" repeatCount="indefinite"/></rect>
+  <rect x="95" y="205" width="5" height="5"><animate attributeName="opacity" values=".2;1;.2" dur="3.6s" repeatCount="indefinite"/></rect>
+ </g>
  <rect x="-130" y="24" width="105" height="212" fill="#7CFF9B" opacity=".045">
   <animate attributeName="x" from="-130" to="1030" dur="8s" repeatCount="indefinite"/>
  </rect>
