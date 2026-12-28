@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="104" viewBox="0 0 1000 104">
+<defs><pattern id="sg" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1B4931" opacity=".5"/></pattern><linearGradient id="fade"><stop stop-color="#7CFF9B" stop-opacity="0"/><stop offset=".5" stop-color="#7CFF9B" stop-opacity=".9"/><stop offset="1" stop-color="#7CFF9B" stop-opacity="0"/></linearGradient></defs>
+<rect width="1000" height="104" rx="14" fill="#07120C"/><rect width="1000" height="104" rx="14" fill="url(#sg)"/><rect x="12" y="12" width="976" height="80" rx="9" fill="none" stroke="#28583A"/>
+<g font-family="monospace" font-size="13" letter-spacing="3" fill="#B5DCC1">
+<text x="42" y="59">[ ONLINE ]</text><text x="250" y="59">LEARNING</text><text x="470" y="59">BUILDING</text><text x="690" y="59">EXPLORING</text><text x="885" y="59">REPEAT_</text>
+</g>
+<rect x="-180" y="14" width="110" height="76" fill="url(#fade)" opacity=".28"><animate attributeName="x" from="-180" to="1080" dur="6s" repeatCount="indefinite"/></rect>
+<g fill="#7CFF9B"><circle cx="215" cy="53" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="1.7s" repeatCount="indefinite"/></circle><circle cx="435" cy="53" r="3"><animate attributeName="opacity" values="1;.2;1" dur="2.1s" repeatCount="indefinite"/></circle><circle cx="655" cy="53" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="865" cy="53" r="3"><animate attributeName="opacity" values="1;.2;1" dur="1.9s" repeatCount="indefinite"/></circle></g>
+</svg>
