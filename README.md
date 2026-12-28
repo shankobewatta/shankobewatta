@@ -107,6 +107,18 @@ I enjoy turning ideas into practical digital projects, exploring emerging techno
 
 ---
 
+## ░ GITHUB ACHIEVEMENTS
+
+<div align="center">
+
+[![Achievements](https://img.shields.io/badge/VIEW_GITHUB_ACHIEVEMENTS-102F20?style=for-the-badge&logo=github&logoColor=7CFF9B)](https://github.com/shankobewatta?tab=achievements)
+
+<sub>Milestones earned through contributing, collaborating, and building in public.</sub>
+
+</div>
+
+---
+
 ## ░ CONNECT
 
 <div align="center">
