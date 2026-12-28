@@ -1,0 +1,119 @@
+<!--
+  PROFILE README — Commit Grid inspired
+  Built for github.com/shankobewatta
+-->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:07130d,50:0b2418,100:102f20&height=150&section=header&text=NEMINDU%20SHAN&fontSize=42&fontColor=7CFF9B&fontAlignY=52&desc=BUILDING%20IDEAS%20INTO%20REALITY&descSize=12&descColor=C4E8CF&animation=fadeIn" width="100%" />
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-7CFF9B?style=for-the-badge&logo=githubpages&logoColor=07130d)](https://shankobewatta.github.io/nemindu-shan-cv/)
+[![GitHub](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=7CFF9B)](https://github.com/shankobewatta)
+
+<br/>
+
+<sub><b>✦ COMMIT GRID / PERSONAL PROFILE ✦</b></sub>
+
+</div>
+
+---
+
+## ░ ABOUT
+
+Hey! I'm **Nemindu Shan** — a Sri Lankan student interested in the intersection of **technology, business, and creative problem-solving**.
+
+I enjoy turning ideas into practical digital projects, exploring emerging technologies, and continuously building my skills through hands-on work.
+
+- ⌘ Interested in **AI, web development, cloud computing, and cybersecurity**
+- ⌘ Exploring how **technology and business** can work together
+- ⌘ Learning by building, experimenting, and improving
+- ⌘ Open to collaborating on meaningful projects
+
+---
+
+## ░ TECH STACK
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-0B1B12?style=for-the-badge&logo=python&logoColor=7CFF9B)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1B12?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-0B1B12?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0B1B12?style=for-the-badge&logo=css3&logoColor=1572B6)
+![Git](https://img.shields.io/badge/Git-0B1B12?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0B1B12?style=for-the-badge&logo=github&logoColor=7CFF9B)
+
+<br/>
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-102F20?style=flat-square&logo=openai&logoColor=7CFF9B)
+![Cloud](https://img.shields.io/badge/Cloud_Computing-102F20?style=flat-square&logo=microsoftazure&logoColor=7CFF9B)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-102F20?style=flat-square&logo=protonvpn&logoColor=7CFF9B)
+![Design](https://img.shields.io/badge/Graphic_Design-102F20?style=flat-square&logo=canva&logoColor=7CFF9B)
+![UIUX](https://img.shields.io/badge/UI%2FUX-102F20?style=flat-square&logo=figma&logoColor=7CFF9B)
+
+</div>
+
+---
+
+## ░ FEATURED BUILDS
+
+| PROJECT | WHAT IT IS |
+|:--|:--|
+| **[Ayubowan Trails](https://github.com/shankobewatta/ayubowan-trails)** | A Sri Lanka travel discovery project focused on places, stays, food, and travel. |
+| **[HELGRO](https://github.com/shankobewatta/helgro)** | A smart agriculture platform concept for Sri Lankan farmers. |
+| **[Evolution Auto](https://github.com/shankobewatta/evolution-auto)** | A website and digital platform concept for the automotive space. |
+| **[seat.lk](https://github.com/shankobewatta/seatlk)** | A stadium and seat-booking project. |
+| **[Gesture Cam](https://github.com/shankobewatta/gesture-cam)** | An experimental camera and gesture-based project. |
+
+<div align="center">
+<sub>MORE EXPERIMENTS · MORE BUILDS · ALWAYS LEARNING</sub>
+</div>
+
+---
+
+## ░ GITHUB ACTIVITY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shankobewatta&show_icons=true&hide_border=true&bg_color=0B1B12&title_color=7CFF9B&icon_color=7CFF9B&text_color=D7EBDD&rank_icon=github" />
+<img width="49%" src="https://streak-stats.demolab.com?user=shankobewatta&hide_border=true&background=0B1B12&ring=7CFF9B&fire=7CFF9B&currStreakLabel=7CFF9B&sideLabels=D7EBDD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=91AA99" />
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shankobewatta&layout=compact&hide_border=true&bg_color=0B1B12&title_color=7CFF9B&text_color=D7EBDD" />
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=shankobewatta&bg_color=0B1B12&color=D7EBDD&line=7CFF9B&point=7CFF9B&area=true&hide_border=true" />
+
+</div>
+
+---
+
+## ░ CURRENTLY EXPLORING
+
+```text
+[■■■■■■□□□□] Artificial Intelligence & AI Agents
+[■■■■■□□□□□] Python & JavaScript
+[■■■■■□□□□□] Cloud Technologies
+[■■■■□□□□□□] Cybersecurity
+[■■■■□□□□□□] Business Analysis & FinTech
+```
+
+<sub>Progress bars are visual markers for areas I'm exploring — not formal skill ratings.</sub>
+
+---
+
+## ░ CONNECT
+
+<div align="center">
+
+**Have an idea, project, or opportunity? Let's connect.**
+
+[![Portfolio](https://img.shields.io/badge/VIEW_MY_PORTFOLIO-7CFF9B?style=for-the-badge&logo=googlechrome&logoColor=07130d)](https://shankobewatta.github.io/nemindu-shan-cv/)
+[![GitHub](https://img.shields.io/badge/FOLLOW_ON_GITHUB-111827?style=for-the-badge&logo=github&logoColor=7CFF9B)](https://github.com/shankobewatta)
+
+<br/>
+
+<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+
+<sub>✦ DESIGNED WITH A GRID MINDSET · BUILT WITH CURIOSITY ✦</sub>
+
+</div>
