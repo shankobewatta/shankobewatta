@@ -13,12 +13,6 @@
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/shankobewatta/shankobewatta/main/assets/pixel-shan-grid.svg" width="100%" alt="Contribution-style pixel grid spelling SHAN" />
-
-<sub>▣ EACH SQUARE BUILDS THE BIGGER PICTURE</sub>
-
-<br/><br/>
-
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-7CFF9B?style=for-the-badge&logo=githubpages&logoColor=07130d)](https://shankobewatta.github.io/nemindu-shan-cv/)
 [![GitHub](https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=7CFF9B)](https://github.com/shankobewatta)
 
