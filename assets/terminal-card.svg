@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
+<defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1b3b29" opacity=".4"/></pattern></defs>
+<rect width="1000" height="270" rx="16" fill="#07120C"/><rect width="1000" height="270" rx="16" fill="url(#g)"/>
+<rect x="18" y="18" width="964" height="234" rx="12" fill="#0B1B12" stroke="#2A5B3C"/>
+<path d="M18 58h964" stroke="#2A5B3C"/>
+<circle cx="44" cy="39" r="6" fill="#7CFF9B"/><circle cx="66" cy="39" r="6" fill="#568C68"/><circle cx="88" cy="39" r="6" fill="#315B40"/>
+<text x="500" y="44" fill="#A8CDB4" font-family="monospace" font-size="13" text-anchor="middle">shan@github: ~/profile</text>
+<g font-family="monospace" font-size="18">
+<text x="52" y="98" fill="#7CFF9B">$ whoami</text><text x="180" y="98" fill="#E1F2E5">Nemindu Shan</text>
+<text x="52" y="134" fill="#7CFF9B">$ focus --now</text><text x="225" y="134" fill="#E1F2E5">AI · Web Development · Cloud · Business</text>
+<text x="52" y="170" fill="#7CFF9B">$ build --next</text><text x="225" y="170" fill="#E1F2E5">Ideas into practical digital projects</text>
+<text x="52" y="206" fill="#7CFF9B">$ status</text><text x="150" y="206" fill="#E1F2E5">Learning continuously <tspan fill="#7CFF9B">▌</tspan></text>
+</g>
+</svg>
