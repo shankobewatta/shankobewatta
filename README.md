@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shankobewatta/shankobewatta/main/assets/pixel-name-banner.gif" width="100%" alt="Pixel-grid banner spelling Nemindu Shan" />
+<img src="https://raw.githubusercontent.com/shankobewatta/shankobewatta/main/assets/pixel-name-banner.svg" width="100%" alt="Pixel-grid banner spelling Nemindu Shan" />
 
 <br/>
 
